@@ -1,0 +1,23 @@
+{
+  "input_scale": 0.04787284370482437,
+  "kernel_scale": 0.0037343415219014083,
+  "dense_scale": 0.0008398265115858063,
+  "activation_scale": 0.08563252950082419,
+  "divisor": 479,
+  "correct": 55,
+  "n": 96,
+  "changed": 1,
+  "demo_indices": [
+    408,
+    300,
+    252,
+    276
+  ],
+  "demo_predictions": [
+    2,
+    1,
+    2,
+    3
+  ],
+  "verified_native": true
+}

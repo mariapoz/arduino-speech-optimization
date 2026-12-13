@@ -1,0 +1,41 @@
+{
+  "base_epoch": 28,
+  "python": "3.13.18 (main, Oct 26 2026, 15:28:15) [GCC 13.3.0]",
+  "platform": "Linux-6.6.159+-x86_64-with-glibc2.39",
+  "numpy": "2.4.6",
+  "threadpools": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/usr/local/lib/python3.13/dist-packages/numpy.libs/libscipy_openblas64_-32a4b2a6.so",
+      "version": "0.3.31.188.0",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "control_epoch": 13,
+  "l1": [
+    10.687588691711426,
+    9.319581985473633,
+    8.907086372375488,
+    10.26297378540039,
+    10.35369873046875,
+    11.367507934570312,
+    8.875576972961426,
+    10.58747673034668
+  ],
+  "keep4": [
+    0,
+    4,
+    5,
+    7
+  ],
+  "ft4_epoch": 3,
+  "keep2": [
+    0,
+    5
+  ],
+  "ft2_epoch": 2
+}

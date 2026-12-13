@@ -1,0 +1,3 @@
+resource,used_bytes,available_bytes
+static_SRAM,188,2048
+Flash,19070,32256

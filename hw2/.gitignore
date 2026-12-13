@@ -1,0 +1,9 @@
+__pycache__/
+rerun/
+.venv/
+.pio/
+.vscode/
+UnoVoice/test_*/
+*.wav
+*.npy
+.DS_Store

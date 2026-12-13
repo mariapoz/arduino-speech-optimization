@@ -1,0 +1,7 @@
+model,mode,threshold_db,correct,accuracy,false_commands_of_48,correct_commands_of_48
+base8,original,10.8,55,0.5729166666666666,32,39
+base8,gate,10.8,78,0.8125,8,39
+ft4,original,10.8,54,0.5625,31,37
+ft4,gate,10.8,77,0.8020833333333334,7,37
+ft4_int8,original,10.8,55,0.5729166666666666,31,38
+ft4_int8,gate,10.8,78,0.8125,7,38
